@@ -62,7 +62,7 @@ static const cc_config_parameter_metadata_t parameter_pool[] = {
   },
   {
     .number            = 2,
-    .next_number       = 0,
+    .next_number       = 3,
     .file_id           = ZAF_FILE_ID_CC_CONFIGURATION_WITH_OFFSET(1),
     .migration_handler = NULL,
 
@@ -74,6 +74,25 @@ static const cc_config_parameter_metadata_t parameter_pool[] = {
       .min_value.as_int32 = 10,
       .max_value.as_int32 = 100,
       .default_value.as_int32 = 35,
+      .flags.read_only = 0,
+      .flags.altering_capabilities = 0,
+      .flags.advanced = 0,
+    },
+  },
+  {
+    .number            = 3,
+    .next_number       = 0,
+    .file_id           = ZAF_FILE_ID_CC_CONFIGURATION_WITH_OFFSET(2),
+    .migration_handler = NULL,
+
+    .attributes = {
+      .name = "Auto Report period",
+      .info = "Sensor auto reporting period (seconds)",
+      .format = CC_CONFIG_PARAMETER_FORMAT_SIGNED_INTEGER,
+      .size = CC_CONFIG_PARAMETER_SIZE_32_BIT,
+      .min_value.as_int32 = 1,
+      .max_value.as_int32 = 3600,
+      .default_value.as_int32 = 1800,
       .flags.read_only = 0,
       .flags.altering_capabilities = 0,
       .flags.advanced = 0,

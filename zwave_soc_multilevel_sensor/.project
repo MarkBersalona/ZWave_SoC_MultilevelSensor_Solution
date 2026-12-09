@@ -4016,11 +4016,6 @@
 			<locationURI>STUDIO_SDK_LOC/protocol/z-wave/ZAF/CommandClasses/Configuration/inc/CC_Configuration.h</locationURI>
 		</link>
 		<link>
-			<name>simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/Configuration/src/CC_Configuration.c</name>
-			<type>1</type>
-			<locationURI>STUDIO_SDK_LOC/protocol/z-wave/ZAF/CommandClasses/Configuration/src/CC_Configuration.c</locationURI>
-		</link>
-		<link>
 			<name>simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/Configuration/src/cc_configuration_config_api.h</name>
 			<type>1</type>
 			<locationURI>STUDIO_SDK_LOC/protocol/z-wave/ZAF/CommandClasses/Configuration/src/cc_configuration_config_api.h</locationURI>
@@ -4109,11 +4104,6 @@
 			<name>simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_SensorHandlerTypes.h</name>
 			<type>1</type>
 			<locationURI>STUDIO_SDK_LOC/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_SensorHandlerTypes.h</locationURI>
-		</link>
-		<link>
-			<name>simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_Support.c</name>
-			<type>1</type>
-			<locationURI>STUDIO_SDK_LOC/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_Support.c</locationURI>
 		</link>
 		<link>
 			<name>simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/cc_multilevel_sensor_config_api.h</name>

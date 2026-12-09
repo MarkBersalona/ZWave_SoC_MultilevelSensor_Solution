@@ -53,3 +53,16 @@ zw_cc_configuration:
       altering_capabilities: 0
       read_only: 0
       advanced: 0
+    - name: "Auto Report period"
+      number: 3
+      file_id: 2
+      info: "Sensor auto reporting period (seconds)"
+      size: CC_CONFIG_PARAMETER_SIZE_32_BIT
+      format: CC_CONFIG_PARAMETER_FORMAT_SIGNED_INTEGER
+      min_value: 1
+      max_value: 3600
+      default_value: 1800
+      altering_capabilities: 0
+      read_only: 0
+      advanced: 0
+      

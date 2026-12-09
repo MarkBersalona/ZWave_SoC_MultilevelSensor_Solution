@@ -1,5 +1,5 @@
 simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_Support.o: \
- C:/Users/mbersalona/SimplicityStudio/SDKs/simplicity_sdk/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_Support.c \
+ ../simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_Support.c \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\applicationutilities\misc.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zwave\zw_transport_api.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zwave\zw_security_api.h \
@@ -23,10 +23,12 @@ simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\applicationutilities\zw_transportendpoint.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\inc\cc_multilevelsensor_support.h \
  F:\SiLabs_projects\ZWave_SoC_MultilevelSensor_Solution\zwave_soc_multilevel_sensor\config/cc_multilevel_sensor_support_config.h \
- C:/Users/mbersalona/SimplicityStudio/SDKs/simplicity_sdk/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_SensorHandler.h \
- C:/Users/mbersalona/SimplicityStudio/SDKs/simplicity_sdk/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_SensorHandlerTypes.h \
+ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevelsensor_sensorhandler.h \
+ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\CC_MultilevelSensor_SensorHandlerTypes.h \
+ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevelsensor_sensorhandlertypes.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevel_sensor_config_api.h \
- c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevelsensor_sensorhandlertypes.h
+ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\inc\cc_configuration.h \
+ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zpal\zpal_nvm.h
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\applicationutilities\misc.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zwave\zw_transport_api.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zwave\zw_security_api.h:
@@ -50,7 +52,9 @@ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\app
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\applicationutilities\zw_transportendpoint.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\inc\cc_multilevelsensor_support.h:
 F:\SiLabs_projects\ZWave_SoC_MultilevelSensor_Solution\zwave_soc_multilevel_sensor\config/cc_multilevel_sensor_support_config.h:
-C:/Users/mbersalona/SimplicityStudio/SDKs/simplicity_sdk/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_SensorHandler.h:
-C:/Users/mbersalona/SimplicityStudio/SDKs/simplicity_sdk/protocol/z-wave/ZAF/CommandClasses/MultilevelSensor/src/CC_MultilevelSensor_SensorHandlerTypes.h:
-c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevel_sensor_config_api.h:
+c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevelsensor_sensorhandler.h:
+c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\CC_MultilevelSensor_SensorHandlerTypes.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevelsensor_sensorhandlertypes.h:
+c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\multilevelsensor\src\cc_multilevel_sensor_config_api.h:
+c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\inc\cc_configuration.h:
+c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zpal\zpal_nvm.h:

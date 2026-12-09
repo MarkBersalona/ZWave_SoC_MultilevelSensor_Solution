@@ -1,5 +1,5 @@
 simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/Configuration/src/CC_Configuration.o: \
- C:/Users/mbersalona/SimplicityStudio/SDKs/simplicity_sdk/protocol/z-wave/ZAF/CommandClasses/Configuration/src/CC_Configuration.c \
+ ../simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/Configuration/src/CC_Configuration.c \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\inc\cc_configuration.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\applicationutilities\zaf_types.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zwave\zw_security_api.h \
@@ -101,7 +101,8 @@ simplicity_sdk_2025.6.3/protocol/z-wave/ZAF/CommandClasses/Configuration/src/CC_
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zpal\zpal_init.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\src\cc_configuration_config_api.h \
  c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\src\cc_configuration_io.h \
- c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\transportlayer\inc\zaf_transport_tx.h
+ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\transportlayer\inc\zaf_transport_tx.h \
+ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\components\swtimer\swtimer.h
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\inc\cc_configuration.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\applicationutilities\zaf_types.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\include\zwave\zw_security_api.h:
@@ -204,3 +205,4 @@ c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\dist\in
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\src\cc_configuration_config_api.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\commandclasses\configuration\src\cc_configuration_io.h:
 c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\zaf\transportlayer\inc\zaf_transport_tx.h:
+c:\users\mbersalona\simplicitystudio\sdks\simplicity_sdk\protocol\z-wave\components\swtimer\swtimer.h:
